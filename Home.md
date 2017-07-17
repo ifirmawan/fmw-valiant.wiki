@@ -11,4 +11,4 @@ adalah versi ke-3 dari pengembangan fmw-fmw yang sudah dirilis sebelumnya.
 * Mendukung instalasi paket dengan Composer
 * Mendukung instalasi paket Front-End Bower
 * Dapat membuat Controller dalam folder **Action**. **[Cek TKP](https://github.com/ifirmawan/fmw-valiant/tree/master/actions)**.
-* Proses Query dihandle oleh _Plugin Meedo_ . (Cek TKP)[https://medoo.in/]
+* Proses Query dihandle oleh _Plugin Meedo_ . [Cek TKP](https://medoo.in/)
